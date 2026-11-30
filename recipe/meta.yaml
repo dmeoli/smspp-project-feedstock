@@ -58,6 +58,7 @@ requirements:
     - coin-or-clp
     - coin-or-osi
     - highs >=1.10.0
+    - libdaqp
     - lemon
     - libsvm
     - stopt >=6.3 mpi_msmpi_*  # [win and mpi == "msmpi"]
@@ -647,6 +648,8 @@ outputs:
       host:
         - {{ pin_subpackage('libsmspp', exact=True) }}
         - highs
+        - libdaqp
+        - qpoases
         - libboost-devel
         - eigen
         - netcdf-cxx4
@@ -692,6 +695,8 @@ outputs:
         - bzip2
         - mkl-devel {{ mkl_devel }}  # [win]
         - highs
+        - libdaqp
+        - qpoases
         - libboost-devel
         - eigen
         - netcdf-cxx4
@@ -731,6 +736,8 @@ outputs:
         - {{ pin_subpackage('libsmspp-milp', exact=True) }}
         - {{ pin_subpackage('libsmspp', exact=True) }}
         - highs
+        - libdaqp
+        - qpoases
         - libboost-devel
         - eigen
         - netcdf-cxx4
@@ -1004,6 +1011,8 @@ outputs:
         - bzip2
         - mkl-devel {{ mkl_devel }}  # [win]
         - highs
+        - libdaqp
+        - qpoases
         - libboost-devel
         - eigen
         - netcdf-cxx4
@@ -1057,6 +1066,8 @@ outputs:
         - bzip2
         - mkl-devel {{ mkl_devel }}  # [win]
         - highs
+        - libdaqp
+        - qpoases
         - libboost-devel
         - eigen
         - netcdf-cxx4
@@ -1113,6 +1124,8 @@ outputs:
         - bzip2
         - mkl-devel {{ mkl_devel }}  # [win]
         - highs
+        - libdaqp
+        - qpoases
         - libboost-devel
         - eigen
         - netcdf-cxx4
@@ -1176,6 +1189,8 @@ outputs:
         - libopenblas
         - mkl-devel {{ mkl_devel }}  # [win]
         - highs
+        - libdaqp
+        - qpoases
         - libboost-devel
         - eigen
         - netcdf-cxx4
@@ -1238,6 +1253,8 @@ outputs:
         - bzip2
         - mkl-devel {{ mkl_devel }}  # [win]
         - highs
+        - libdaqp
+        - qpoases
         - stopt >=5.16  # [unix]
         - stopt >=6.3 mpi_msmpi_*  # [win and mpi == "msmpi"]
         - stopt >=6.3 mpi_impi_*  # [win and mpi == "impi-devel"]
@@ -1300,6 +1317,8 @@ outputs:
         - bzip2
         - mkl-devel {{ mkl_devel }}  # [win]
         - highs
+        - libdaqp
+        - qpoases
         - libboost-devel
         - eigen
         - netcdf-cxx4
@@ -1343,6 +1362,8 @@ outputs:
         - {{ pin_subpackage('libsmspp', exact=True) }}
         - lemon
         - highs
+        - libdaqp
+        - qpoases
         - libboost-devel
         - eigen
         - netcdf-cxx4
@@ -1387,6 +1408,8 @@ outputs:
         - libgomp  # [linux]
         - llvm-openmp  # [osx]
         - highs
+        - libdaqp
+        - qpoases
         - libboost-devel
         - eigen
         - netcdf-cxx4
@@ -1429,6 +1452,8 @@ outputs:
         - {{ pin_subpackage('libsmspp-mcf', exact=True) }}
         - {{ pin_subpackage('libsmspp', exact=True) }}
         - highs
+        - libdaqp
+        - qpoases
         - libgomp  # [linux]
         - llvm-openmp  # [osx]
         - libboost-devel
@@ -1484,6 +1509,8 @@ outputs:
         - bzip2
         - mkl-devel {{ mkl_devel }}  # [win]
         - highs
+        - libdaqp
+        - qpoases
         - libgomp  # [linux]
         - llvm-openmp  # [osx]
         - libboost-devel
@@ -1530,6 +1557,8 @@ outputs:
         - {{ pin_subpackage('libsmspp-milp', exact=True) }}
         - {{ pin_subpackage('libsmspp', exact=True) }}
         - highs
+        - libdaqp
+        - qpoases
         - libboost-devel
         - eigen
         - netcdf-cxx4
@@ -1589,6 +1618,8 @@ outputs:
         - bzip2
         - mkl-devel {{ mkl_devel }}  # [win]
         - highs
+        - libdaqp
+        - qpoases
         - stopt >=5.16  # [unix]
         - stopt >=6.3 mpi_msmpi_*  # [win and mpi == "msmpi"]
         - stopt >=6.3 mpi_impi_*  # [win and mpi == "impi-devel"]
